@@ -1,0 +1,15 @@
+{
+  "name": "Hidden Artwork",
+  "description": "In a dimly lit, cluttered storeroom, a beam of sunlight streams down through a ceiling skylight, illuminating floating dust motes. At the center of the spotlight sits a sturdy wooden crate reinforced with metal brackets and rivets, resting on a weathered wooden table. A large white question mark is painted on the front of the box, creating an atmosphere of mystery and anticipation.",
+  "external_url": "https://world-topics.github.io/worldtest",
+  "image": "https://storage.10001mb.com/collection/worldtest/token/0.png",
+  "attributes": [
+    { "trait_type": "Container", "value": "Crate" },
+    { "trait_type": "Category", "value": "Shipping" },
+    { "trait_type": "Type", "value": "Mystery" },
+    { "trait_type": "Count", "value": 1 },
+    { "trait_type": "Space", "value": "Storeroom" },
+    { "trait_type": "Time", "value": "Day" },
+    { "trait_type": "Birthday", "display_type": "date", "value": 1798156734 }
+  ]
+}
