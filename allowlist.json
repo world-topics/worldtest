@@ -1,0 +1,55 @@
+[
+  {
+    "0x29630a211141CD38d9AB2ece1297D2F88E7FfbA0": {
+      "mintParams": {
+        "mintPrice": "0",
+        "maxTotalMintableByWallet": 2,
+        "startTime": 1796083200,
+        "endTime": 1801440000,
+        "dropStageIndex": 1,
+        "maxTokenSupplyForStage": 5,
+        "feeBps": 1000,
+        "restrictFeeRecipients": true
+      },
+      "proof": [
+        "0x41b127bc32a5bb987049f1410fb57f780b742ce324d606eb38dad56b2fd3e1e6",
+        "0x0f058fe3afd71cb22c8774b6ebf430ed764c34da343cde4e1d3bf984c38c9e58"
+      ]
+    }
+  },
+  {
+    "0xa0f072bF793d104e0c67B9C120A35d051a6DE301": {
+      "mintParams": {
+        "mintPrice": "0",
+        "maxTotalMintableByWallet": 1,
+        "startTime": 1796083200,
+        "endTime": 1801440000,
+        "dropStageIndex": 1,
+        "maxTokenSupplyForStage": 5,
+        "feeBps": 1000,
+        "restrictFeeRecipients": true
+      },
+      "proof": [
+        "0xacf766d476e9f8e216e137d6daae864a0761aaa49d76a439b78f0b562a45d650",
+        "0x0f058fe3afd71cb22c8774b6ebf430ed764c34da343cde4e1d3bf984c38c9e58"
+      ]
+    }
+  },
+  {
+    "0x43B4c437e4a17982ce3cA09D3D90e213e75d7d95": {
+      "mintParams": {
+        "mintPrice": "0",
+        "maxTotalMintableByWallet": 5,
+        "startTime": 1796083200,
+        "endTime": 1801440000,
+        "dropStageIndex": 1,
+        "maxTokenSupplyForStage": 5,
+        "feeBps": 1000,
+        "restrictFeeRecipients": true
+      },
+      "proof": [
+        "0x80fc83788d914948c3ec5c34a58142d59ab950ea6366054c2287d094ceeefa9f"
+      ]
+    }
+  }
+]
